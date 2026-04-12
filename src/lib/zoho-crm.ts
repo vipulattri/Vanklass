@@ -50,7 +50,7 @@ export interface WaitlistZohoLeadInput {
   english_level?: string | null;
   /** Mapped to CRM field Native_Language */
   native_language?: string | null;
-  /** Mapped to CRM field Phone */
+  /** Mapped to CRM field Mobile */
   phone?: string | null;
 }
 
@@ -425,7 +425,7 @@ function buildLeadRecord(input: WaitlistZohoLeadInput): Record<string, string> {
   if (native) record.Native_Language = native;
 
   const phone = input.phone?.trim();
-  if (phone) record.Phone = phone;
+  if (phone) record.Mobile = phone;
 
   return record;
 }
