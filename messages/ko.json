@@ -1,0 +1,62 @@
+{
+  "Metadata": {
+    "title": "VanKlass – 실제 영어를 배워보세요",
+    "description": "실제 사람들과 대화를 나누면서 영어를 배워보세요. 나한테 맞는 일정에 성장하는 경험을 노려보세요",
+    "keywords": "영어 배우기, 영어 수업, 영어 선생님, 온라인 영어, 실제 대화, 영어 회화, 영어 튜터링"
+  },
+  "Nav": {
+    "signIn": "로그인",
+    "signUp": "회원가입"
+  },
+  "Waitlist": {
+    "title": "실제 영어를 배워보세요",
+    "description": "실제 사람들과 대화를 나누면서 영어를 배워보세요. 나한테 맞는 일정에 성장하는 경험을 노려보세요",
+    "placeholder": "이메일을 입력하세요",
+    "cta": "지금 시작하기",
+    "social": "+1000명이 이미 참여했습니다",
+    "footer": "© {year} Odessos Systems Inc. 모든 권리 보유.",
+    "success": "감사합니다. 담당자가 연락드릴 것입니다.",
+    "error": "오류가 발생했습니다. 다시 시도해 주세요.",
+    "invalidEmail": "유효한 이메일 주소를 입력해 주세요.",
+    "modalTitle": "거의 다 왔어요!",
+    "modalDescription": "시작하기 위해 몇 가지 정보를 더 입력해 주세요.",
+    "firstName": "이름",
+    "lastName": "성",
+    "emailLabel": "이메일",
+    "cancel": "취소",
+    "getStarted": "시작하기",
+    "submit": "시작하기",
+    "originLanguage": "모국어",
+    "originLanguagePlaceholder": "예: 스페인어",
+    "englishLevel": "영어 수준",
+    "englishLevelPlaceholder": "수준 선택",
+    "country": "국가",
+    "countryPlaceholder": "예: 한국",
+    "phone": "전화번호 (선택)",
+    "phonePlaceholder": "+1 555 000 0000"
+  },
+  "HomePage": {
+    "metaTitle": "VanKlass – 실제 사람들과 영어를 배워보세요",
+    "metaDescription": "자격을 갖춘 원어민 선생님과의 실제 1:1 대화를 통해 영어를 배우세요. 오늘부터 자신감 있게 말하기 시작하세요.",
+    "title": "실제 사람들과 영어를 배워보세요",
+    "subtitle": "실제 영어 선생님과 나누는 실제 영어 대화",
+    "getStarted": "시작하기",
+    "signIn": "로그인",
+    "signUp": "회원가입",
+    "goToDashboard": "대시보드로 이동"
+  },
+  "SignInPage": {
+    "metaTitle": "로그인 – VanKlass",
+    "metaDescription": "VanKlass 계정에 로그인하여 수업에 접속하고 영어 학습을 계속하세요."
+  },
+  "SignUpPage": {
+    "metaTitle": "회원가입 – VanKlass",
+    "metaDescription": "VanKlass 무료 계정을 만들고 실제 자격을 갖춘 선생님과 영어 학습을 시작하세요."
+  },
+  "RegisterStudentPage": {
+    "metaTitle": "계정 설정 중 – VanKlass",
+    "metaDescription": "VanKlass 학생 계정을 준비하고 있습니다.",
+    "settingUp": "계정을 설정하는 중…",
+    "tryAgain": "다시 시도"
+  }
+}

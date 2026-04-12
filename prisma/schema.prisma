@@ -1,0 +1,36 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model PrelaunchLead {
+  id               Int      @id @default(autoincrement())
+  first_name       String
+  last_name        String?
+  email            String
+  origin_language  String?
+  english_level    String?
+  phone            String?
+  country          String?
+  created_at       DateTime @default(now())
+
+  @@map("prelaunch_leads")
+}
+
+/** Singleton row `id = 1`: Zoho refresh token for automatic access_token renewal */
+model ZohoIntegration {
+  id             Int      @id
+  refresh_token  String
+  updated_at     DateTime @updatedAt
+
+  @@map("zoho_integration")
+}

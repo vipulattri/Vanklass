@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: vanklass
+      POSTGRES_PASSWORD: vanklass
+      POSTGRES_DB: vanklass
+    volumes:
+      - vanklass_pgdata:/var/lib/postgresql/data
+
+volumes:
+  vanklass_pgdata:

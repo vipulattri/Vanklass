@@ -1,0 +1,62 @@
+{
+  "Metadata": {
+    "title": "VanKlass – Apprenez l'anglais pour de vrai",
+    "description": "Apprenez l'anglais avec de vraies personnes ayant de vraies conversations, dans de vraies situations. Obtenez une expérience adaptée à votre emploi du temps.",
+    "keywords": "apprendre l'anglais, cours d'anglais, professeurs d'anglais, anglais en ligne, vraies conversations, parler anglais, tutorat anglais"
+  },
+  "Nav": {
+    "signIn": "Se connecter",
+    "signUp": "S'inscrire"
+  },
+  "Waitlist": {
+    "title": "Apprenez l'anglais pour de vrai",
+    "description": "Apprenez l'anglais avec de vraies personnes ayant de vraies conversations, dans de vraies situations. Obtenez une expérience adaptée à votre emploi du temps",
+    "placeholder": "Entrez votre adresse e-mail",
+    "cta": "Commencer maintenant",
+    "social": "+1000 personnes ont déjà rejoint",
+    "footer": "© {year} Odessos Systems Inc. Tous droits réservés.",
+    "success": "Merci. Quelqu'un vous contactera.",
+    "error": "Une erreur s'est produite. Veuillez réessayer.",
+    "invalidEmail": "Veuillez entrer une adresse e-mail valide.",
+    "modalTitle": "Encore un peu !",
+    "modalDescription": "Quelques détails supplémentaires pour commencer.",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "emailLabel": "E-mail",
+    "cancel": "Annuler",
+    "getStarted": "Commencer",
+    "submit": "Commencer",
+    "originLanguage": "Langue maternelle",
+    "originLanguagePlaceholder": "ex. Espagnol",
+    "englishLevel": "Niveau d'anglais",
+    "englishLevelPlaceholder": "Sélectionner le niveau",
+    "country": "Pays",
+    "countryPlaceholder": "ex. France",
+    "phone": "Téléphone (facultatif)",
+    "phonePlaceholder": "+1 555 000 0000"
+  },
+  "HomePage": {
+    "metaTitle": "VanKlass – Apprenez l'anglais avec de vraies personnes",
+    "metaDescription": "Apprenez l'anglais à travers de vraies conversations individuelles avec des professeurs natifs qualifiés. Commencez à parler avec confiance aujourd'hui.",
+    "title": "Apprenez l'anglais avec de vraies personnes",
+    "subtitle": "De vraies conversations en anglais avec de vrais professeurs d'anglais",
+    "getStarted": "Commencer",
+    "signIn": "Se connecter",
+    "signUp": "S'inscrire",
+    "goToDashboard": "Aller au tableau de bord"
+  },
+  "SignInPage": {
+    "metaTitle": "Connexion – VanKlass",
+    "metaDescription": "Connectez-vous à votre compte VanKlass pour accéder à vos leçons et continuer à apprendre l'anglais."
+  },
+  "SignUpPage": {
+    "metaTitle": "Inscription – VanKlass",
+    "metaDescription": "Créez votre compte VanKlass gratuit et commencez à apprendre l'anglais avec de vrais professeurs qualifiés."
+  },
+  "RegisterStudentPage": {
+    "metaTitle": "Configuration de votre compte – VanKlass",
+    "metaDescription": "Nous préparons votre compte étudiant VanKlass.",
+    "settingUp": "Configuration de votre compte…",
+    "tryAgain": "Réessayer"
+  }
+}

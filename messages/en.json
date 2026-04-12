@@ -1,0 +1,62 @@
+{
+  "Metadata": {
+    "title": "VanKlass – Learn English For Real",
+    "description": "Learn English with real people having real conversations, in real situations. Get a tailored experience for your schedule.",
+    "keywords": "learn English, English lessons, English teachers, online English, real conversations, English speaking, English tutoring"
+  },
+  "Nav": {
+    "signIn": "Sign in",
+    "signUp": "Sign up"
+  },
+  "Waitlist": {
+    "title": "Learn English For Real",
+    "description": "Learn English with real people having real conversations, in real situations. Get a tailored experience for your schedule",
+    "placeholder": "Enter your email",
+    "cta": "Start Now",
+    "social": "+1000 people already joined",
+    "footer": "© {year} Odessos Systems Inc. All rights reserved.",
+    "success": "Thank you. Someone will reach out to you.",
+    "error": "Something went wrong. Please try again.",
+    "invalidEmail": "Please enter a valid email address.",
+    "modalTitle": "Almost there!",
+    "modalDescription": "Just a few more details to get you started.",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "emailLabel": "Email",
+    "cancel": "Cancel",
+    "getStarted": "Get Started",
+    "submit": "Get Started",
+    "originLanguage": "Native language",
+    "originLanguagePlaceholder": "e.g. Spanish",
+    "englishLevel": "English level",
+    "englishLevelPlaceholder": "Select level",
+    "country": "Country",
+    "countryPlaceholder": "e.g. Mexico",
+    "phone": "Phone (optional)",
+    "phonePlaceholder": "+1 555 000 0000"
+  },
+  "HomePage": {
+    "metaTitle": "VanKlass – Learn English with Real People",
+    "metaDescription": "Learn English through real one-on-one conversations with qualified native teachers. Start speaking with confidence today.",
+    "title": "Learn English with real people",
+    "subtitle": "Real English conversations with real English teachers",
+    "getStarted": "Get started",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "goToDashboard": "Go to dashboard"
+  },
+  "SignInPage": {
+    "metaTitle": "Sign In – VanKlass",
+    "metaDescription": "Sign in to your VanKlass account to access your lessons and continue learning English."
+  },
+  "SignUpPage": {
+    "metaTitle": "Sign Up – VanKlass",
+    "metaDescription": "Create your free VanKlass account and start learning English with real, qualified teachers."
+  },
+  "RegisterStudentPage": {
+    "metaTitle": "Setting Up Your Account – VanKlass",
+    "metaDescription": "We're getting your VanKlass student account ready.",
+    "settingUp": "Setting up your account…",
+    "tryAgain": "Try again"
+  }
+}

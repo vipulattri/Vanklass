@@ -1,0 +1,62 @@
+{
+  "Metadata": {
+    "title": "VanKlass – 本物の英語を学ぼう",
+    "description": "ネイティブとのリアルな会話で、実践的な英語を学ぼう。あなたのペースで、あなたに合わせた体験を。",
+    "keywords": "英語学習, 英語レッスン, 英語教師, オンライン英語, リアル会話, 英会話, 英語個別指導"
+  },
+  "Nav": {
+    "signIn": "ログイン",
+    "signUp": "新規登録"
+  },
+  "Waitlist": {
+    "title": "本物の英語を学ぼう",
+    "description": "ネイティブとのリアルな会話で、実践的な英語を学ぼう。あなたのペースで、あなたに合わせた体験を。",
+    "placeholder": "メールアドレスを入力",
+    "cta": "今すぐ始める",
+    "social": "+1000人がすでに参加済み",
+    "footer": "© {year} Odessos Systems Inc. 無断複写・転載を禁じます。",
+    "success": "ありがとうございます。担当者よりご連絡いたします。",
+    "error": "エラーが発生しました。もう一度お試しください。",
+    "invalidEmail": "有効なメールアドレスを入力してください。",
+    "modalTitle": "もう少しです！",
+    "modalDescription": "開始するためにもう少し詳細を教えてください。",
+    "firstName": "名",
+    "lastName": "姓",
+    "emailLabel": "メールアドレス",
+    "cancel": "キャンセル",
+    "getStarted": "始める",
+    "submit": "始める",
+    "originLanguage": "母国語",
+    "originLanguagePlaceholder": "例：スペイン語",
+    "englishLevel": "英語レベル",
+    "englishLevelPlaceholder": "レベルを選択",
+    "country": "国",
+    "countryPlaceholder": "例：日本",
+    "phone": "電話番号（任意）",
+    "phonePlaceholder": "+1 555 000 0000"
+  },
+  "HomePage": {
+    "metaTitle": "VanKlass – 本物の人々と英語を学ぼう",
+    "metaDescription": "資格を持つネイティブ教師との本物の一対一の会話を通じて英語を学びましょう。今日から自信を持って話し始めましょう。",
+    "title": "本物の人々と英語を学ぼう",
+    "subtitle": "本物の英語教師との本物の英語会話",
+    "getStarted": "始める",
+    "signIn": "ログイン",
+    "signUp": "新規登録",
+    "goToDashboard": "ダッシュボードへ"
+  },
+  "SignInPage": {
+    "metaTitle": "ログイン – VanKlass",
+    "metaDescription": "VanKlassアカウントにログインして、レッスンにアクセスし英語学習を続けましょう。"
+  },
+  "SignUpPage": {
+    "metaTitle": "新規登録 – VanKlass",
+    "metaDescription": "VanKlassの無料アカウントを作成して、本物の資格を持つ教師と英語を学び始めましょう。"
+  },
+  "RegisterStudentPage": {
+    "metaTitle": "アカウントの設定中 – VanKlass",
+    "metaDescription": "VanKlassの学生アカウントを準備しています。",
+    "settingUp": "アカウントを設定中…",
+    "tryAgain": "もう一度試す"
+  }
+}
